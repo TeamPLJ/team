@@ -27,3 +27,4 @@ build/
 # 로컬 전용
 .scratch/
 *기획서*.md
+docs/face-test-photo-links.html
