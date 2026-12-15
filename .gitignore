@@ -23,3 +23,8 @@ node_modules/
 dist/
 build/
 *.log
+
+# 로컬 시험 사진·측정 결과 (올리지 않음)
+web/local/
+__pycache__/
+*.onnx
