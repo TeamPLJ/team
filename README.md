@@ -2,13 +2,12 @@
 
 NC AI 과정 팀 프로젝트 **Team PLJ** (박준 · 이성빈 · 정승희)의 팀 공용 저장소입니다.
 
-- **할 일·회의록·주간 보고**: [Team PLJ 보드](https://github.com/orgs/TeamPLJ/projects/1) (공개, 강사님 공유용 링크)
-- **공모전 자료**: [위키 「공모전 자료」](https://github.com/TeamPLJ/team/wiki/%EA%B3%B5%EB%AA%A8%EC%A0%84-%EC%9E%90%EB%A3%8C) — Open Agentic Web Challenge 한글 정리와 원문 링크 (12/8 저장소에서 위키로 옮김)
-- **코드**: 데스크별 저장소에 따로 둡니다 (만들면 여기에 링크)
+[팀 위키](https://github.com/TeamPLJ/team/wiki) · [작업보고](https://github.com/TeamPLJ/team/wiki/%EC%9E%91%EC%97%85%EB%B3%B4%EA%B3%A0) · [팀 보드](https://github.com/orgs/TeamPLJ/projects/1)
 
-## 기록 쓰는 법
-
-회의 시간, 회의록·주간보고·작업 카드를 어디에 어떻게 쓰는지는 [위키 「기록 쓰는 법」](https://github.com/TeamPLJ/team/wiki/%EA%B8%B0%EB%A1%9D-%EC%93%B0%EB%8A%94-%EB%B2%95)에 있습니다.
+- **팀 운영** · [전체 일정](https://github.com/TeamPLJ/team/wiki/%EC%9D%BC%EC%A0%95)과 [기록 쓰는 법](https://github.com/TeamPLJ/team/wiki/%EA%B8%B0%EB%A1%9D-%EC%93%B0%EB%8A%94-%EB%B2%95)을 확인하세요. [회의록](https://github.com/TeamPLJ/team/issues?q=is%3Aissue%20label%3A%ED%9A%8C%EC%9D%98%EB%A1%9D)과 [주간보고](https://github.com/TeamPLJ/team/issues?q=is%3Aissue%20label%3A%EC%A3%BC%EA%B0%84%EB%B3%B4%EA%B3%A0)는 이 저장소의 Issues에 남깁니다.
+- **Open Agentic Web Challenge** · [공모전 위키](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki)에서 기획·규격·실험을, [공모전 저장소](https://github.com/TeamPLJ/open-agentic-web-challenge)에서 코드를 확인하세요.
+- **SAASKR Game** · [게임 저장소](https://github.com/TeamPLJ/saaskr-game)에 개발 자료를 모읍니다.
+- **박람회·수익화** · 조사와 아이디어는 [팀 위키](https://github.com/TeamPLJ/team/wiki)에 모읍니다.
 
 ## 지킬 것
 
