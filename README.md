@@ -8,7 +8,8 @@ NC AI 과정 팀 프로젝트 **Team PLJ** (박준 · 이성빈 · 정승희)의
 - **Open Agentic Web Challenge** · [공모전 저장소](https://github.com/TeamPLJ/open-agentic-web-challenge)
   - [공모전 위키](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki)에서 기획·규격·기술 조사와 [전체 구조도](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki/%ED%94%BC%ED%95%B4-%EC%9C%A0%ED%98%95%EB%B3%84-%ED%86%B5%ED%95%A9-%EC%A0%91%EC%88%98%EC%99%80-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%A4%ED%96%89-%EC%84%A4%EA%B3%84), [담당별 작업 명세](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki/%ED%86%B5%ED%95%A9-%EC%A0%91%EC%88%98-%EC%84%B8%EB%B6%80-%EB%AA%85%EC%84%B8)를 확인하세요.
   - [HTML 설계 브랜치](https://github.com/TeamPLJ/open-agentic-web-challenge/tree/sbleeedu1-ai/service-design/docs/service-design)에서 공유본을 내려받으면 구조도에서 작업을 선택하고 변경 영향을 확인할 수 있습니다.
-- **SAASKR Game** · [게임 저장소](https://github.com/TeamPLJ/saaskr-game)에 개발 자료를 모읍니다.
+- **SAASKR Game** · [새벽 2시, 출근 첫날 서버가 털렸다 - ROOT DEFENSE](https://game.saaskr.com/games/%EC%83%88%EB%B2%BD-2%EC%8B%9C-%EC%B6%9C%EA%B7%BC-%EC%B2%AB%EB%82%A0-%EC%84%9C%EB%B2%84%EA%B0%80-%ED%84%B8%EB%A0%B8%EB%8B%A4-root-defense) (PC 전용)
+  - 12/18 게임사스 공개 · [게임 저장소](https://github.com/TeamPLJ/saaskr-game) · [제작 과정](https://github.com/TeamPLJ/saaskr-game/wiki/제작-과정) · [출품 기록](https://github.com/TeamPLJ/saaskr-game/wiki/출품-기록)
 - **박람회·수익화** · 조사와 아이디어는 [팀 위키](https://github.com/TeamPLJ/team/wiki)에 모읍니다.
 
 ## 지킬 것
