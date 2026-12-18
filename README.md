@@ -5,7 +5,9 @@ NC AI 과정 팀 프로젝트 **Team PLJ** (박준 · 이성빈 · 정승희)의
 [팀 위키](https://github.com/TeamPLJ/team/wiki) · [작업보고](https://github.com/TeamPLJ/team/wiki/%EC%9E%91%EC%97%85%EB%B3%B4%EA%B3%A0) · [팀 보드](https://github.com/orgs/TeamPLJ/projects/1)
 
 - **팀 운영** · [전체 일정](https://github.com/TeamPLJ/team/wiki/%EC%9D%BC%EC%A0%95)과 [기록 쓰는 법](https://github.com/TeamPLJ/team/wiki/%EA%B8%B0%EB%A1%9D-%EC%93%B0%EB%8A%94-%EB%B2%95)을 확인하세요. [회의록](https://github.com/TeamPLJ/team/issues?q=is%3Aissue%20label%3A%ED%9A%8C%EC%9D%98%EB%A1%9D)과 [주간보고](https://github.com/TeamPLJ/team/issues?q=is%3Aissue%20label%3A%EC%A3%BC%EA%B0%84%EB%B3%B4%EA%B3%A0)는 이 저장소의 Issues에 남깁니다.
-- **Open Agentic Web Challenge** · [공모전 위키](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki)에서 기획·규격·실험을, [공모전 저장소](https://github.com/TeamPLJ/open-agentic-web-challenge)에서 코드를 확인하세요.
+- **Open Agentic Web Challenge** · [공모전 저장소](https://github.com/TeamPLJ/open-agentic-web-challenge)
+  - [공모전 위키](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki)에서 기획·규격·기술 조사와 [전체 구조도](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki/%ED%94%BC%ED%95%B4-%EC%9C%A0%ED%98%95%EB%B3%84-%ED%86%B5%ED%95%A9-%EC%A0%91%EC%88%98%EC%99%80-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%A4%ED%96%89-%EC%84%A4%EA%B3%84), [담당별 작업 명세](https://github.com/TeamPLJ/open-agentic-web-challenge/wiki/%ED%86%B5%ED%95%A9-%EC%A0%91%EC%88%98-%EC%84%B8%EB%B6%80-%EB%AA%85%EC%84%B8)를 확인하세요.
+  - [HTML 설계 브랜치](https://github.com/TeamPLJ/open-agentic-web-challenge/tree/sbleeedu1-ai/service-design/docs/service-design)에서 공유본을 내려받으면 구조도에서 작업을 선택하고 변경 영향을 확인할 수 있습니다.
 - **SAASKR Game** · [게임 저장소](https://github.com/TeamPLJ/saaskr-game)에 개발 자료를 모읍니다.
 - **박람회·수익화** · 조사와 아이디어는 [팀 위키](https://github.com/TeamPLJ/team/wiki)에 모읍니다.
 
