@@ -12,14 +12,14 @@ jobs:
         if: contains(github.event.issue.labels.*.name, '회의록') || contains(github.event.issue.labels.*.name, '주간보고')
         uses: actions/add-to-project@v1.0.2
         with:
-          project-url: https://github.com/TeamPLJ/team
+          project-url: https://github.com/orgs/TeamPLJ/projects/1
           github-token: ${{ secrets.PROJECT_TOKEN }}
 
       - name: Move to 주간-보고
         if: contains(github.event.issue.labels.*.name, '주간보고')
         uses: titoportas/update-project-fields@v0.1.0
         with:
-          project-url: https://github.com/TeamPLJ/team
+          project-url: https://github.com/orgs/TeamPLJ/projects/1
           github-token: ${{ secrets.PROJECT_TOKEN }}
           field-name: Status
           field-value: 주간-보고
@@ -28,7 +28,7 @@ jobs:
         if: contains(github.event.issue.labels.*.name, '회의록')
         uses: titoportas/update-project-fields@v0.1.0
         with:
-          project-url: https://github.com/TeamPLJ/team
+          project-url: https://github.com/orgs/TeamPLJ/projects/1
           github-token: ${{ secrets.PROJECT_TOKEN }}
           field-name: Status
           field-value: 지난.일일-보고
