@@ -1,24 +1,25 @@
-name: Move Closed Issue to Done Column
+name: Move Issue by Label
 
 on:
   issues:
-    types: [closed]
+    types: [opened, labeled, reopened, closed]
 
 env:
   PROJ_PATH: orgs/TeamPLJ/projects/1
 
 jobs:
   update-project-status:
+    if: contains(github.event.issue.labels.*.name, '회의록') || contains(github.event.issue.labels.*.name, '주간보고')
     runs-on: ubuntu-latest
     steps:
       - name: Add to Project
         id: add-to-project
-        if: contains(github.event.issue.labels.*.name, '회의록') || contains(github.event.issue.labels.*.name, '주간보고')
         uses: actions/add-to-project@v1.0.2
         with:
           project-url: ${{ github.server_url }}/${{ env.PROJ_PATH }}
           github-token: ${{ secrets.PROJECT_TOKEN }}
 
+      # 주간보고는 열림(open), 닫힘(closed), 라벨 부착 시 모두 주간-보고로 이동
       - name: Move to 주간-보고
         if: contains(github.event.issue.labels.*.name, '주간보고')
         uses: titoportas/update-project-fields@v0.1.0
@@ -29,8 +30,9 @@ jobs:
           field-keys: Status
           field-values: 주간-보고
 
+      # 회의록은 이슈가 닫혔을 때(closed)만 지난.일일-보고로 이동
       - name: Move to 지난.일일-보고
-        if: contains(github.event.issue.labels.*.name, '회의록')
+        if: github.event.issue.state == 'closed' && contains(github.event.issue.labels.*.name, '회의록')
         uses: titoportas/update-project-fields@v0.1.0
         with:
           project-url: ${{ github.server_url }}/${{ env.PROJ_PATH }}
