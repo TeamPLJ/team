@@ -4,6 +4,9 @@ on:
   issues:
     types: [closed]
 
+env:
+  PROJ_PATH: orgs/TeamPLJ/projects/1
+
 jobs:
   update-project-status:
     runs-on: ubuntu-latest
@@ -13,14 +16,14 @@ jobs:
         if: contains(github.event.issue.labels.*.name, '회의록') || contains(github.event.issue.labels.*.name, '주간보고')
         uses: actions/add-to-project@v1.0.2
         with:
-          project-url: https://github.com
+          project-url: ${{ github.server_url }}/${{ env.PROJ_PATH }}
           github-token: ${{ secrets.PROJECT_TOKEN }}
 
       - name: Move to 주간-보고
         if: contains(github.event.issue.labels.*.name, '주간보고')
         uses: titoportas/update-project-fields@v0.1.0
         with:
-          project-url: https://github.com
+          project-url: ${{ github.server_url }}/${{ env.PROJ_PATH }}
           github-token: ${{ secrets.PROJECT_TOKEN }}
           item-id: ${{ steps.add-to-project.outputs.itemId }}
           field-keys: Status
@@ -30,7 +33,7 @@ jobs:
         if: contains(github.event.issue.labels.*.name, '회의록')
         uses: titoportas/update-project-fields@v0.1.0
         with:
-          project-url: https://github.com
+          project-url: ${{ github.server_url }}/${{ env.PROJ_PATH }}
           github-token: ${{ secrets.PROJECT_TOKEN }}
           item-id: ${{ steps.add-to-project.outputs.itemId }}
           field-keys: Status
